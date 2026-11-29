@@ -40,7 +40,7 @@ The hardest technical problem was making the ReSpeaker work on the Pi 5: the sto
 
 ## Who did what
 
-- **Hammad and Jawad** Raspberry Pi/ReSpeaker setup, SSH and driver troubleshooting, recording sessions, model training, live testing, LED integration, and documentation.
+**Hammad and Jawad** both team members worked on Raspberry Pi/ReSpeaker setup, SSH and driver troubleshooting, recording sessions, model training, live testing, LED integration, and documentation.
 
 ## AI use
 
